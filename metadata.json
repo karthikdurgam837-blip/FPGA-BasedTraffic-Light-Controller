@@ -1,0 +1,6 @@
+{
+  "name": "Logo Mockup Customizer",
+  "description": "An interactive application to upload your logo and place it on various product mockups like mugs, t-shirts, tote bags, and custom AI-generated backgrounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
